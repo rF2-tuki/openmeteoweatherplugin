@@ -1,0 +1,8 @@
+The MAS2Reader/MAS2File portion of this project is adapted from:
+https://github.com/nlhans/MAS2Extract
+
+The original MAS2Extract project is distributed under the GNU General Public License v3.0.
+See the original repository and README for the license text and attribution.
+
+This adaptation is intended to preserve the original project's in-memory MAS reading
+functionality while integrating it into the .NET 8 Windows Forms application.

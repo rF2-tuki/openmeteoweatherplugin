@@ -1,0 +1,15 @@
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\bin\Release\net8.0-windows\win-x64\rF2OpenMeteosender.exe
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\bin\Release\net8.0-windows\win-x64\rF2OpenMeteosender.deps.json
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\bin\Release\net8.0-windows\win-x64\rF2OpenMeteosender.runtimeconfig.json
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\bin\Release\net8.0-windows\win-x64\rF2OpenMeteosender.dll
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\bin\Release\net8.0-windows\win-x64\rF2OpenMeteosender.pdb
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenMeteosender.GeneratedMSBuildEditorConfig.editorconfig
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenMeteosender.AssemblyInfoInputs.cache
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenMeteosender.AssemblyInfo.cs
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenMeteosender.csproj.CoreCompileInputs.cache
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenMeteosender.dll
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\refint\rF2OpenMeteosender.dll
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenMeteosender.pdb
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenMeteosender.genruntimeconfig.cache
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\ref\rF2OpenMeteosender.dll
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\obj\Release\net8.0-windows\win-x64\rF2OpenM.A3772698.Up2Date

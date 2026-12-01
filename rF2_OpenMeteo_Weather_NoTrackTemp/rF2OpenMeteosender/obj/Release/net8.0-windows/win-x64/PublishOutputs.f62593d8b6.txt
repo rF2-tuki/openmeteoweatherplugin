@@ -1,0 +1,2 @@
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\publish\rF2OpenMeteosender.pdb
+D:\record\rFactor2\plugin\rF2_OpenMeteo_Weather_NoTrackTemp\rF2OpenMeteosender\publish\rF2OpenMeteosender.exe
